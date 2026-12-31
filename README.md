@@ -51,7 +51,7 @@ Coupon:
 
 ## Pro version
 
-[QR Code Woocommerce Pro](https://wooqr.com/pro/) adds the label designer, 12 starter layouts, 26 sheet and roll presets, a larger field library, QR design presets, border frames and JSON import and export.
+[QR Code Woocommerce Pro](https://wooqr.com/pro/) adds the label designer, six starter layouts, 26 sheet and roll presets, a larger field library, QR design presets, border frames and JSON import and export.
 
 ## License
 
