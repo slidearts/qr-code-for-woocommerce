@@ -1,0 +1,46 @@
+.wooqr-wrapper{text-align:center}
+.wooqr-setting-wrapper{   
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    align-items: center;
+    max-width: 100%;
+    margin: 30px auto;
+}
+
+   .wooqr-setting-wrapper .left-panel {
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    border: 0px solid #ccc;
+    box-sizing: border-box;
+    box-shadow: 0 2px 6px #dadce0;
+    padding: 30px 52px;
+    flex-basis: 50%;
+}
+input[type=range]{-webkit-appearance:none;cursor:pointer;     background: #eee;}
+input::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:3px;background-image:-webkit-gradient(linear,left top,left bottom,color-stop(0,#aaa),color-stop(1,#aaa))}
+#wooqrimg-buffer{display:none}
+.right-panel{position:-webkit-sticky;position:sticky;top:100px;align-self:flex-start; flex-basis: 50%;    text-align: center;}
+div#qr-container img {max-width: 450px;height: auto !important;}
+
+.wooqr-setting-wrapper .form-table th{
+         font-weight: 500; 
+        font-size: 18px;
+}
+.wooqr-setting-wrapper select, .wooqr-setting-wrapper input[type="text"] {
+border-radius: 6px;
+border: 1px solid #d6d6d6;
+background-color: #fff;
+font-family: "Open Sans","Helvetica Neue",Arial,"Noto Sans",Sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+min-height: 42px;
+}
+
+.wooqr-setting-wrapper output {
+font-size:18px !important;
+font-weight: 700;
+}

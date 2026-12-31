@@ -1,0 +1,143 @@
+/**
+ * Settings admin — scoped under .wqr-settings.
+ */
+body.woo-qr_page_wooqr-settings #wpcontent {
+	padding-left: 0;
+}
+
+body.woo-qr_page_wooqr-settings .wrap {
+	margin: 0;
+	max-width: none;
+}
+
+.wqr-settings {
+	--wqr-bg: #f7f7f5;
+	--wqr-surface: #ffffff;
+	--wqr-fg: #141413;
+	--wqr-muted: #73726c;
+	--wqr-border: #e8e6e1;
+	--wqr-border-strong: #d9d6cf;
+	--wqr-ink: #1a1a18;
+	--wqr-accent: #0d9488;
+	--wqr-font: "Plus Jakarta Sans", system-ui, sans-serif;
+	box-sizing: border-box;
+	max-width: none;
+	margin: 0;
+	padding: 0 0 32px;
+	font-family: var(--wqr-font);
+	font-size: 14px;
+	line-height: 1.45;
+	color: var(--wqr-fg);
+	-webkit-font-smoothing: antialiased;
+}
+
+.wqr-settings *,
+.wqr-settings *::before,
+.wqr-settings *::after {
+	box-sizing: border-box;
+}
+
+.wqr-settings .wqr-prop-header {
+	margin: 0;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px 24px;
+	flex-wrap: wrap;
+	padding: 18px 24px;
+	background: var(--wqr-surface);
+	border-bottom: 1px solid var(--wqr-border);
+}
+
+.wqr-settings .wqr-kicker {
+	margin: 0 0 4px;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--wqr-accent);
+}
+
+.wqr-settings .wqr-prop-header h1 {
+	margin: 0;
+	padding: 0;
+	font-size: 24px;
+	font-weight: 650;
+	letter-spacing: -0.03em;
+	line-height: 1.2;
+	color: var(--wqr-fg);
+}
+
+.wqr-settings .wqr-sub {
+	margin: 6px 0 0;
+	color: var(--wqr-muted);
+	font-size: 13px;
+	max-width: none;
+}
+
+.wqr-settings-body {
+	max-width: 720px;
+	margin: 0 auto;
+	padding: 18px 20px 0;
+}
+
+.wqr-settings-card {
+	background: var(--wqr-surface);
+	border: 1px solid var(--wqr-border);
+	border-radius: 0;
+	padding: 20px 22px;
+	margin: 0 0 16px;
+}
+
+.wqr-settings-card h2 {
+	margin: 0 0 14px;
+	font-size: 16px;
+	font-weight: 650;
+}
+
+.wqr-settings-toggle {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 600;
+	margin-bottom: 16px;
+}
+
+.wqr-settings-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin: 0 0 14px;
+}
+
+.wqr-settings-field label {
+	font-weight: 600;
+}
+
+.wqr-settings-field select,
+.wqr-settings-field input[type="number"] {
+	max-width: 360px;
+	min-height: 36px;
+}
+
+.wqr-settings code {
+	font-size: 12px;
+}
+
+.wqr-settings .wqr-settings-support {
+	display: inline-flex;
+	align-items: center;
+	min-height: 36px;
+	padding: 0 14px;
+	border: 1px solid var(--wqr-border-strong);
+	background: var(--wqr-surface);
+	color: var(--wqr-ink);
+	font-weight: 650;
+	text-decoration: none;
+}
+
+.wqr-settings .wqr-settings-support:hover,
+.wqr-settings .wqr-settings-support:focus {
+	border-color: var(--wqr-accent);
+	color: var(--wqr-accent);
+}

@@ -1,0 +1,354 @@
+body.print-mode {
+	overflow: hidden;
+}
+
+.wooqr-switch-mode {
+	align-self: center;
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.wooqr-switch-mode__actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-left: auto;
+}
+
+.wooqr-hide-this {
+	display: none !important;
+}
+
+/* Matched pair: same size/weight; Print = outline, PDF = filled green */
+button#wooqr-pmode,
+button#wooqr-browser-print {
+	text-transform: none;
+	letter-spacing: 0;
+	padding: 0 16px;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 2.15;
+	min-height: 32px;
+	height: auto;
+	border-radius: 3px;
+	box-shadow: none;
+}
+
+button#wooqr-pmode {
+	background: forestgreen;
+	border-color: forestgreen;
+	color: #fff;
+}
+
+button#wooqr-pmode:hover,
+button#wooqr-pmode:focus {
+	background: #228b22;
+	border-color: #228b22;
+	color: #fff;
+}
+
+button#wooqr-browser-print {
+	background: transparent;
+	border: 1px solid #2271b1;
+	color: #2271b1;
+}
+
+button#wooqr-browser-print:hover,
+button#wooqr-browser-print:focus {
+	background: #f0f6fc;
+	border-color: #135e96;
+	color: #135e96;
+}
+
+button#wooqr-enter-pmode {
+	font-size: 14px;
+	background: transparent;
+}
+
+/* Exit: text-only on the left — no chip / background */
+button#wooqr-exit-pmode {
+	position: static;
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	color: #b32d2e;
+	border: 0;
+	line-height: 1.4;
+	background: transparent !important;
+	padding: 4px 2px;
+	font-size: 13px;
+	font-weight: 600;
+	height: auto;
+	min-height: 0;
+	box-shadow: none !important;
+}
+
+button#wooqr-exit-pmode:hover,
+button#wooqr-exit-pmode:focus {
+	background: transparent !important;
+	color: #8a2424;
+	box-shadow: none !important;
+}
+
+button#wooqr-exit-pmode .dashicons {
+	position: static !important;
+	width: 18px;
+	height: 18px;
+	font-size: 18px;
+	line-height: 1;
+	margin: 0;
+	top: auto;
+	left: auto;
+	display: inline-block;
+	vertical-align: middle;
+}
+
+button#wooqr-exit-pmode .wooqr-exit-label {
+	display: inline-block;
+	line-height: 1.3;
+	white-space: nowrap;
+}
+
+/* Full-width minimal print bar: exit left, Print + PDF right.
+   Switch-mode is fixed to the viewport so sticky-chrome stacking
+   cannot bury the controls under the fullscreen sheet. */
+body.print-mode .wooqr-sticky-chrome {
+	position: static;
+	z-index: auto;
+	background: transparent;
+	pointer-events: none;
+	box-shadow: none;
+	border: 0;
+}
+
+body.print-mode #wpr-action-bar {
+	display: none !important;
+}
+
+body.print-mode .fixed-holder {
+	display: block !important;
+	position: static;
+	background: transparent;
+	border: 0;
+	box-shadow: none;
+	padding: 0;
+	margin: 0;
+	height: 0;
+	overflow: visible;
+	pointer-events: none;
+}
+
+body.print-mode .fixed-holder > *:not(.wooqr-switch-mode) {
+	display: none !important;
+}
+
+body.print-mode .wooqr-switch-mode {
+	position: fixed !important;
+	top: 10px;
+	left: 0;
+	right: 0;
+	z-index: 1000002;
+	display: flex !important;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	margin: 0;
+	padding: 0 12px;
+	box-sizing: border-box;
+	background: transparent;
+	border: 0;
+	box-shadow: none;
+	border-radius: 0;
+	pointer-events: none;
+	gap: 12px;
+}
+
+body.print-mode .wooqr-switch-mode > #wooqr-exit-pmode,
+body.print-mode .wooqr-switch-mode > .wooqr-switch-mode__actions {
+	pointer-events: auto;
+}
+
+body.print-mode .wooqr-switch-mode__actions {
+	margin-left: auto;
+	display: flex !important;
+	align-items: center;
+	gap: 8px;
+}
+
+body.print-mode #wooqr-enter-pmode {
+	display: none !important;
+}
+
+/* Compact, high-contrast print actions on the sheet */
+body.print-mode #wooqr-exit-pmode {
+	display: inline-flex !important;
+	align-items: center;
+	gap: 4px;
+	height: 30px;
+	padding: 0 10px;
+	border: 0;
+	border-radius: 0;
+	background: rgba(255, 255, 255, 0.92) !important;
+	box-shadow: 0 1px 2px rgba(20, 20, 19, 0.08);
+	color: #b32d2e;
+	font-size: 12.5px;
+	font-weight: 600;
+}
+
+body.print-mode #wooqr-exit-pmode:hover,
+body.print-mode #wooqr-exit-pmode:focus {
+	background: #fff !important;
+	color: #8a2424;
+}
+
+body.print-mode #wooqr-browser-print,
+body.print-mode #wooqr-pmode {
+	display: inline-flex !important;
+	align-items: center;
+	height: 30px;
+	min-height: 30px;
+	padding: 0 12px;
+	margin: 0;
+	border-radius: 0;
+	font-size: 12.5px;
+	font-weight: 600;
+	line-height: 1;
+	box-shadow: 0 1px 2px rgba(20, 20, 19, 0.08);
+}
+
+body.print-mode #wooqr-browser-print {
+	background: #fff;
+	border: 1px solid #d9d6cf;
+	color: #141413;
+}
+
+body.print-mode #wooqr-browser-print:hover,
+body.print-mode #wooqr-browser-print:focus {
+	background: #fafaf8;
+	border-color: #c9c6bf;
+	color: #141413;
+}
+
+body.print-mode #wooqr-pmode {
+	background: #1a1a18;
+	border: 1px solid #1a1a18;
+	color: #fff;
+}
+
+body.print-mode #wooqr-pmode:hover,
+body.print-mode #wooqr-pmode:focus {
+	background: #2a2a27;
+	border-color: #2a2a27;
+	color: #fff;
+}
+
+/* Print Mode = finalized preview — no remove controls / hover chrome */
+body.print-mode .wooqr-remove,
+body.print-mode .pro-item:hover .wooqr-remove,
+body.print-mode .wooqr-sheet-cell:hover .wooqr-remove {
+	display: none !important;
+	visibility: hidden !important;
+	opacity: 0 !important;
+	pointer-events: none !important;
+	width: 0 !important;
+	height: 0 !important;
+	font-size: 0 !important;
+}
+
+/* No full-bleed white overlay bar — sheets sit on a plain page */
+body.print-mode .product-grid-container:before {
+	display: none !important;
+}
+
+body.print-mode .product-grid-container {
+	position: fixed;
+	inset: 0;
+	z-index: 999999;
+	height: 100%;
+	width: 100%;
+	overflow-x: hidden;
+	overflow-y: auto;
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	background: #fff;
+}
+
+body.print-mode #wooqr-data.wooqr-sheet-stack,
+body.print-mode #wooqr-data {
+	overflow-x: hidden !important;
+	overflow-y: visible;
+	max-height: none;
+	max-width: 100%;
+	position: relative;
+	margin: 0 auto;
+	padding: 8px 0 24px;
+	box-sizing: border-box;
+}
+
+body.print-mode .wooqr-sheet-page {
+	max-width: 100%;
+	box-sizing: border-box;
+}
+
+/* PDF capture host — keep QR square and visible for html2canvas */
+.wooqr-pdf-page .iqr-image img {
+	display: block !important;
+	max-width: none !important;
+	max-height: none !important;
+	visibility: visible !important;
+	opacity: 1 !important;
+}
+
+/* Per-label PDF raster host (off-screen clone of designed label) */
+.wooqr-pdf-label-host .iqr-image img,
+.wooqr-pdf-label-host .iqr-image canvas,
+.wooqr-pdf-label-host .iqr-image svg {
+	display: block !important;
+	max-width: none !important;
+	max-height: none !important;
+	visibility: visible !important;
+	opacity: 1 !important;
+}
+.wooqr-pdf-label-host .wooqr-label {
+	margin: 0 !important;
+}
+
+.wooqr-poption > * {
+	display: block;
+}
+
+.wooqr-poption {
+	margin-right: 15px;
+	position: relative;
+}
+
+.wooqr-poption > input {
+	width: 100px;
+}
+
+.wooqr-poption > select {
+	font-size: 12px;
+	min-height: 16px !important;
+}
+
+input#wooqr-grid-margin {
+	width: 60px;
+	min-height: 25px !important;
+	line-height: 1;
+	font-size: 13px;
+}
+
+.wooqr-poption.wooqr-margin-option:after {
+	position: absolute;
+	right: -18px;
+	top: -3px;
+	color: #484848;
+	font-size: 13px;
+}
+
+.wooqr-poption.wooqr-margin {
+	margin-right: 5px;
+}
